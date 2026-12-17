@@ -1,0 +1,267 @@
+
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f4f1;
+    color: #292929;
+}
+
+/* Full browser window */
+
+.success-page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+}
+
+/* Main container */
+
+.success-card {
+    width: 100%;
+    min-height: calc(100vh - 70px);
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 55px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* Success icon */
+
+.success-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #e8f7ed;
+    border: 6px solid #ccebd6;
+    color: #239653;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 52px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Main heading */
+
+.success-card h1 {
+    color: #542b35;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.success-message {
+    font-size: 17px;
+    color: #777;
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Status */
+
+.status-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    background: #eaf7ee;
+    color: #25834a;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    background: #25834a;
+    border-radius: 50%;
+}
+
+/* Order details */
+
+.order-details {
+    width: 100%;
+    max-width: 950px;
+    background: #faf8f6;
+    border: 1px solid #eee6df;
+    border-radius: 15px;
+    padding: 30px 40px;
+    margin-bottom: 40px;
+}
+
+.order-details h2 {
+    color: #542b35;
+    font-size: 23px;
+    margin-bottom: 20px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #e9dfd9;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 19px 5px;
+    border-bottom: 1px solid #eee8e3;
+    font-size: 16px;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row span {
+    color: #777;
+}
+
+.detail-row strong {
+    color: #333;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.detail-row .order-status {
+    color: #25834a;
+}
+
+.detail-row .amount {
+    color: #542b35;
+    font-size: 20px;
+}
+
+/* Buttons */
+
+.success-actions {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.success-actions a {
+    min-width: 210px;
+    padding: 17px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.primary-btn {
+    background: #542b35;
+    color: #fff;
+    border: 1px solid #542b35;
+}
+
+.primary-btn:hover {
+    background: #713d49;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background: #fff;
+    color: #542b35;
+    border: 1px solid #542b35;
+}
+
+.secondary-btn:hover {
+    background: #f8eeee;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+
+.footer-note {
+    color: #999;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .success-page {
+        padding: 15px;
+    }
+
+    .success-card {
+        min-height: calc(100vh - 30px);
+        padding: 35px 25px;
+    }
+
+    .success-card h1 {
+        font-size: 28px;
+    }
+
+    .order-details {
+        padding: 25px 20px;
+    }
+
+    .success-actions a {
+        min-width: 0;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    .success-icon {
+        width: 75px;
+        height: 75px;
+        font-size: 38px;
+    }
+
+    .success-card h1 {
+        font-size: 23px;
+    }
+
+    .success-message {
+        font-size: 14px;
+    }
+
+    .order-details h2 {
+        font-size: 19px;
+    }
+
+    .detail-row {
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    .success-actions {
+        flex-direction: column;
+    }
+
+    .success-actions a {
+        width: 100%;
+    }
+}
